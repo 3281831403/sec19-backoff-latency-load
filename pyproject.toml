@@ -1,0 +1,8 @@
+[project]
+name = "sec19-backoff-latency-load"
+version = "0.1.0"
+description = "Multi-objective task: backoff delays against serialized schedule size"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
